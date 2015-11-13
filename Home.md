@@ -1,0 +1,3 @@
+Welcome to the PassMaster wiki!
+
+Well, things have gone incredibly well for a first attempt at an android app. I've been able to figure out most every major issue I've run into. I think that even if no one else uses it or finds it useful I certainly will. Its the password manager I've been wanting for the longest time, ever since smart phones have been around I've thought this was a good idea, and now I've got it. Almost. Still need to add xml site importing and password generation, but that's it. This idea of mine is almost done.
